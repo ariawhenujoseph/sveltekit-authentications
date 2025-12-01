@@ -1,0 +1,1 @@
+<h1 class="font-bold flex justify-center items-center h-screen text-4xl">Welcome to the home page</h1>
